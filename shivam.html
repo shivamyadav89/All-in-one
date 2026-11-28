@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+<style>
+    *{
+  margin: 0%;
+}
+header {
+  
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    border-bottom: 6px solid #138808;
+        }
+
+    header img {
+      width: 55px;
+       height: 55px;
+        }
+
+        .heading {
+            text-align: center;
+        }
+
+ .heading h1 {
+      color: #138808;
+      font-size:20px;
+        }
+
+ .heading p {
+     color: #444;
+     margin-top: 2px;
+     font-size: 10px;
+    }
+    
+    
+    
+    body {
+  font-family: Arial;
+  background: white;
+  padding: 20px;
+}
+form {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #ccc;
+}
+h2 {
+  text-align: center;
+  color: #087b50;
+}
+p {
+  text-align: center;
+  color: gray;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 9px 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+button {
+  width: 100%;
+  padding: 13px;
+  background: #087b50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background: #055c3b;
+}
+
+    
+    
+    
+    
+    footer {
+            background: #138808;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-top: 5px solid #ff9933;
+            margin-top: 100px;
+        }
+</style>
+
+<body>
+    <body>
+  <div style="background:#ff9933; height: 6px;width: 100%;">
+</div>
+<div style="background: white; height: 6px;width: 100%;">
+</div>
+<div style="background: #138808; height: 6px;width: 100%;">
+</div>
+      <header>
+
+        <img src="bb.png" alt="Logo">
+
+        <div class="heading">
+            <h1>GOVERNMENT SCHEME PORTAL</h1>
+            <p>Government Services Information Centre</p>
+        </div>
+
+        <img src="india_gov_in.png" alt="India Government">
+
+    </header>
+    
+    <body>
+
+      <form id="myForm">
+      <h2>Government Scheme Form</h2>
+      <p>Government Scheme Information Registration</p>
+      
+      <input type="text" placeholder="Full Name" required>
+      
+      <input type="text" placeholder="Father's Name" required>
+      
+      <input type="tel" placeholder="Mobile Number" pattern="[0-9]{10}" required>
+      
+      <input type="email" placeholder="Email Address">
+      
+      <select required>
+      <option value="">Select Gender</option>
+      <option>Male</option>
+      <option>Female</option>
+      <option>Other</option>
+      </select>
+      
+      <input type="date" required>
+      
+      <select required>
+      <option value="">Select State</option>
+      <option>Uttar Pradesh</option>
+      <option>Bihar</option>
+      <option>Delhi</option>
+      <option>Rajasthan</option>
+      <option>Madhya Pradesh</option>
+      <option>Other</option>
+      </select>
+      
+      <input type="text" placeholder="District" required>
+      
+      <input type="text" placeholder="Village / City">
+      
+      <select required>
+      <option value="">Select Government Scheme</option>
+      <option>PM Awas Yojana</option>
+      <option>PM Kisan Samman Nidhi</option>
+      <option>Ayushman Bharat Yojana</option>
+      <option>Ujjwala Yojana</option>
+      <option>Old Age Pension</option>
+      <option>Scholarship Scheme</option>
+      <option>Beti Bachao Beti padao </option>
+      <option>Employment Scheme</option>
+      <option>Education Scholarship</option>
+      <option>Farmaer Scheme</option>
+      <option></option>
+      <option>Farmaer Scheme</option>
+      <option>Farmaer Scheme</option>
+      <option>Farmaer Scheme</option>
+      <option>Other</option>
+      </select>
+      
+      <textarea placeholder="Full Address"></textarea>
+      
+      <textarea placeholder="Your Message"></textarea>
+      
+      <label>
+      <input type="checkbox" required style="width:auto;">
+      I confirm that the information is correct.
+      </label>
+      
+      <button type="submit">Submit Application</button>
+      
+      </form>
+      
+      <script>
+      document.getElementById("myForm").onsubmit = function(e) {
+        e.preventDefault();
+        alert("Your Form Submitted Successfully!");
+        this.reset();
+      };
+      </script>
+      
+      </body>
+    
+    
+    
+     <footer>
+        <p>© 2026 Government Scheme Information Centre</p>
+        <p>Designed for Educational Project</p>
+    </footer>
+</body>
+
+</html>
